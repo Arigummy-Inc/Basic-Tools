@@ -16,9 +16,12 @@ The installer installs APT dependencies (including `f3`, `pv`, filesystem and pa
 ├── stm-looder.sh
 ├── rpi-tool.sh
 ├── orange-tool.sh
-└── Bin/
-    └── probe-rs
+├── Bin/
+│   └── probe-rs
+└── Firmware/
 ```
+
+`Bin/` contains executable tools; `Firmware/` is for user-provided MCU firmware and SBC disk images. Existing files in `Bin/` are not moved automatically; move your firmware and images to `Firmware/` manually.
 
 ## Usage
 
