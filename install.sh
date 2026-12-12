@@ -61,7 +61,8 @@ sudo udevadm control --reload-rules
 sudo udevadm trigger --subsystem-match=usb
 sudo udevadm trigger --subsystem-match=hidraw
 
-mkdir -p "$TOOLS_DIR/Bin"
+# Keep executable tools separate from user-provided firmware and disk images.
+mkdir -p "$TOOLS_DIR/Bin" "$TOOLS_DIR/Firmware"
 install -m 0755 "$probe" "$TOOLS_DIR/Bin/probe-rs"
 for script in "${SCRIPTS[@]}"; do
     install -m 0755 "$work/$script" "$TOOLS_DIR/$script"
